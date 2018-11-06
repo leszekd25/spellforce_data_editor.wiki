@@ -15,3 +15,5 @@ These are the main branches. They contain the project in the current state and a
 **vanilla branch**
 
 This branch contains a version of the project for Spellforce v. 1.01 to 1.10 (confirmed). It is not currently maintained.
+
+For a quick of editor functionality, see [SpellforceDataEditor](https://github.com/leszekd25/spellforce_data_editor/wiki/SpellforceDataEditor).
