@@ -92,7 +92,7 @@ After you select GameData to open, you can choose any from numerous categories t
 
 **44. Weapon types**: Info about available weapon types.
 
-**45. Weapon materials**: Info about available weapon materials. Seems unused though...
+**45. Weapon materials**: Info about available weapon materials. Seems to be unused...
 
 **46. Unknown (3)**: See category 3.
 
