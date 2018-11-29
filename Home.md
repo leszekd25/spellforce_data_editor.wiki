@@ -10,7 +10,7 @@ This branch, ironically, exists as a documentation of state of the project it wa
 
 **clean-up and with-viewer branch**
 
-These are the main branches. They contain the project in the current state and are actively maintained as of 5.11.2018. with-viewer branch includes Asset Viewer, which considerably increases the compiled project size, therefore it's separated from clean-up branch.
+These are the main branches. They contain the project in the current state and are actively maintained as of 5.11.2018. with-viewer branch includes Asset Viewer and Script Builder, which considerably increase the compiled project size, therefore it's separated from clean-up branch.
 
 **vanilla branch**
 
