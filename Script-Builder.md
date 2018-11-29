@@ -36,6 +36,8 @@ To convert a script to its Lua representation, select Script -> Preview Active S
 
 ## More info
 
+Each platform which is associated with a map should be named PXXX, where XXX is platform number (for example, Greyfell platform ID is 63, so the platform is named P63). Not sticking to this convention might break things in game.
+
 Each script has a type assigned to it. To see more, go to {Script types}.
 
 Each category contains elements of different types. To see more, go to {tabs...}.
