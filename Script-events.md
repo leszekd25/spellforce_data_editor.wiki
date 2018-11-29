@@ -1,6 +1,6 @@
 ## Script events
 
-Here is a list of all available events in the editor. Unless noted otherwise, these are placed in the root control of a State type script.
+Here is a list of all available events in the editor. Unless noted otherwise, these are placed in the root control of a script.
 
 ## Events category
 
@@ -39,5 +39,9 @@ Here is a list of all available events in the editor. Unless noted otherwise, th
 **OnAttackPattern**:
 
 **OnFollowMe/Toggle/Forever**:
+
+## RTSSpawnSystems category
+
+**InitSpawn/RtsSpawnNT**: Allow setting a spawn using the parameters. Used only in SCRIPT_RTSSPAWN type script!
 
 tbd...
