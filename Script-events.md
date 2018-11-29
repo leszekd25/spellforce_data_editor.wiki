@@ -44,4 +44,8 @@ Here is a list of all available events in the editor. Unless noted otherwise, th
 
 **InitSpawn/RtsSpawnNT**: Allow setting a spawn using the parameters. Used only in SCRIPT_RTSSPAWN type script!
 
+## Cinematics category
+
+**CreateCutScene**: Generates a cutscene from supplied data. Only used in SCRIPT_CUTSCENE type script!
+
 tbd...
