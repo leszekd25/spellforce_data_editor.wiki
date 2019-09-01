@@ -44,7 +44,9 @@ Use LMB to paint the terrain with chosen tile. Press RMB to set tile to paint wi
 
 ## Slope-based paint
 A special painting tool exists for modifying the look of the map. Slope-based paint tool can be found under **Tools->Slope-based paint**. It is used to paint whole map depending on how steep the terrain is.
+
 ![enter image description here](https://lh3.googleusercontent.com/l4cqFrwZmxyd2W0yCD9Xb6RlMxNW1Oy1DCT3BvkyOrwC3r4lH4GAxDLGS1YMXeL3UHN1s5lQr0mi)
+
 ### Slope threshold
 You can set threshold for the paint tool, which is used to determine which one of the groups will be used to paint on the specific parts of the map. Angle varies between 0 and 90 - 0 meaning only the **tiles above threshold** group will be used for painting, 90 meaning the same but for the **tiles below threshold** group, and anything inbetween will use both of the groups depending on terrain slope.
 
