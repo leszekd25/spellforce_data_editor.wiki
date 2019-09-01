@@ -28,7 +28,7 @@ The button visible under **Mod description** does the same thing.
 #### Reload mod list
 You should use this option after you manually moved some mods to the mods directory while Mod Manager was running.
 #### Make your own mod
-You run Mod Creator tool using this option. More on this on **Creating mods** page.
+You run Mod Creator tool using this option. More on this on **[Creating mods](https://github.com/leszekd25/spellforce_data_editor/wiki/Creating-mods)** page.
 
 ### Settings
 #### SpellForce.exe run arguments
