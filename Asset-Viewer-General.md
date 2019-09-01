@@ -43,12 +43,12 @@ In addition to selecting this mode, you must also specify message type to load i
 After you select message type, primary list fills up with all sounds belonging to the type found in game PAKs.
 
 ## Primary and secondary item panels
-In addition to displaying list of items depending on viewer mode, the panels contain an "Extract" button. Using it will extract all assets displayed/played currently in the viewer to the SpellForce Editor directory, respecting SpellForce directory tree. 
+In addition to displaying list of items depending on viewer mode, the panels contain the "**Extract** button. Using it will extract all assets displayed/played currently in the viewer to the SpellForce Editor directory, respecting SpellForce directory tree. 
 
-For example, if you extract a building from game PAKs, two folders will be created in GameData Editor directory: "mesh" and "texture". 3D building model will land in "mesh" folder, while its textures will end up in "texture" folder.
+For example, if you extract a building from game PAKs, two folders will be created in GameData Editor directory: **mesh** and **texture**. 3D building model will land in **mesh** folder, while its textures will end up in **texture** folder.
 
 ## Animation/sound player
-After you open an animation or sound in Asset Viewer, you can use this player to control the played resource. It's pretty straightforward: "Play" plays/resumes the animation/sound, "Stop" stops the animation/sound. Dragging the scroll bar will set the animation/sound time to a given value.
+After you open an animation or sound in Asset Viewer, you can use this player to control the played resource. It's pretty straightforward: **Play** plays/resumes the animation/sound, **Stop** stops the animation/sound. Dragging the scroll bar will set the animation/sound time to a given value.
 
 ## 3D display
 When you select a mesh or an animated mesh, or use synchronized viewer mode, this is where the 3D resource will be displayed.
