@@ -2,7 +2,9 @@
 Mod Manager allows you to install and uninstall packages made in Mod Creator, to be used in your SpellForce game.
 
 ## User interface
+
 ![enter image description here](https://lh3.googleusercontent.com/2ZjaRYyyJlY30NDw1Ktr8WIRx9toyzurOXGQ3XFY39w0Kzij5UWoNO7N4T8M_GZYpfuwsNxA6acD)
+
 ## Mod file name
 Required. Specify short mod name that will be seen on Mod Creator's mod list.
 
@@ -12,7 +14,9 @@ If your asset directory contains **data\\GameData.cff** file, it will not be put
 
 ## Add mod information
 It's good to let users know what the mod does before installing it. To that end, you're allowed to specify additional information to embed into mod file.
+
 ![enter image description here](https://lh3.googleusercontent.com/Qcb4-RkwcVBoMrcqSn-6QKFrqjfUr1Juxs2ZbTfK536-yg3-0BbSdDeqw8SLc1E3ooHD8LQLxMb4)
+
 ### Mod name
 Long, proper name of your mod
 ### Author
