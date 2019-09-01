@@ -3,13 +3,15 @@ While there already exists an official Map Editor, it can't be run on modern Int
 
 ## User Interface
 Here's a short description of the Map Editor interface.
+
 ![enter image description here](https://lh3.googleusercontent.com/tcg3QTpubEoVU1n90MZsk1pvIp8_tTXOzq6Xf6IhgEiLaGX5WwDsYGEnXardQ5ivV4m-SgBl-_AS)
-1 - Opened map file
-2 - Menu bar
-3 - Editor mode selection
-4 - Inspector
-5 - 3D display
-6 - Editor Status
+
+1. Opened map file
+2. Menu bar
+3. Editor mode selection
+4. Inspector
+5. 3D display
+6. Editor Status
 
 ## Menu bar
 Menu bar contains the following menus: File, Tools.
