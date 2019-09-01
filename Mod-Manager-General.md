@@ -10,7 +10,10 @@ After you run Mod Manager for the first time, it does several things:
 - It creates **mods** and **backup** directory. **mods** directory is where you put your mods to manage, and **backup** contains original **GameData.cff**, **SpellForce.exe** and the entirety of original **map** directory.
 - It also generates **modtemplates** directory, currently only for storing which mods were used last time.
 
-## User interface![enter image description here](https://lh3.googleusercontent.com/YcGWQl0QdSfKYIB2u6cja4VHpbSeTyKcEzeYaLjWdhM-MDoPjXkN0hknUQtM1wgp9ySXd-3NJpDT)
+## User interface
+
+![enter image description here](https://lh3.googleusercontent.com/YcGWQl0QdSfKYIB2u6cja4VHpbSeTyKcEzeYaLjWdhM-MDoPjXkN0hknUQtM1wgp9ySXd-3NJpDT)
+
 1. Menu bar
 2. Mod description
 3. Mod panel
