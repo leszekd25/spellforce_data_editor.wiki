@@ -33,15 +33,20 @@ Select a unit from the list to either modify its unit ID or to remove it using *
 Each spawn has defined several waves which generate units over time. A wave consists of start time, wave spawn period and units per wave spawn.
 
 Example: a hypothetical spawn type has defined two waves: wave A and wave B.
+
 Wave A starts 5 minutes into the game, has period of 2 minutes and generates two units: unit X and unit Y.
+
 Wave B starts 8 minutes into the game,  has period of 1 minute and generates one unit: unit Z.
+
 Here's timeline of events for your spawn:
-Minute 5: spawn unit X and Y (wave A)
-Minute 7: spawn unit X and Y (wave A)
-Minute 8: spawn unit Z (wave B)
-Minute 9: spawn unit X, Y and Z (wave A and B)
-Minute 10: spawn unit Z (wave B)
-Minute 11: spawn unit X, Y and Z (wave A and B)
+
+- Minute 5: spawn unit X and Y (wave A)
+- Minute 7: spawn unit X and Y (wave A)
+- Minute 8: spawn unit Z (wave B)
+- Minute 9: spawn unit X, Y and Z (wave A and B)
+- Minute 10: spawn unit Z (wave B)
+- Minute 11: spawn unit X, Y and Z (wave A and B)
+
 And so on...
 
 Select a wave from the **spawn type wave list** to edit its parameters. You can change **wave start time** below the list, you can add new wave at specified time using **Add** button, or you can remove selected wave with **Remove** button.
