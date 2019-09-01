@@ -41,6 +41,7 @@ Redoes a change you've previously undone. Note that you can't redo a change you'
 ### Special
 #### Find all references (F3)
 This special tool allows you to find all places where selected gamedata element is **referenced**.
+
 ![enter image description here](https://lh3.googleusercontent.com/f129Chu3uAj067ylBlBCmf9CDA-p48SrIRwS8I6QTB5Y5s5ZNQwA7DaPbLaeg150eV5D7a7RGhXc)
 
 You can select any of the references to instantly edit the referencing element.
@@ -85,6 +86,7 @@ Editor status simply displays whether there's an operation currently running.
 
 ## Backtracking panel
 You may have noticed that some of the element data are displayed in a field with **orange** background. Such fields are **gamedata link fields**. Whenever you see a gamedata link field, you can right-click it, and the editor will display content of the element the field links to.
+
 ![enter image description here](https://lh3.googleusercontent.com/631_yzeFva-_cXYYz9Dzw5iw8DSTYZ1AbzPKkOlYq-MvjOc0h7827u1bHD8koCKst7NxGlukZSIs)
 
 On the left side of the backtrack panel you see the name of the element the gamedata field linked to. On the right side the "Back" button appears. Clicking the button will return to editing the element the gamedata link field linked from.
