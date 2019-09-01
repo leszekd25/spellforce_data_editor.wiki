@@ -6,16 +6,17 @@ Game directory doesn't have to be specified in order to use this tool.
 Here's a short description of the GameData Editor interface.
 
 ![enter image description here](https://lh3.googleusercontent.com/a0HAwkbCDcYcxT-K-VRf-JmHL_MLFnxUd0XoI5v0hA4Df9M520M4_X_zk1mtMRtDJf4_CSIVSRs4)
-1 - Opened GameData file
-2 - Menu bar
-3 - Selected **category**
-4 - Modification panel
-5 - **Elements** contained within selected category
-6 - Search utility
-7 - Editor Status
-8 - **Backtracking** panel (unused here)
-9 - Selected element inspector
-10 - Selected element description and additional information
+
+1. Opened GameData file
+2. Menu bar
+3. Selected **category**
+4. Modification panel
+5. **Elements** contained within selected category
+6. Search utility
+7. Editor Status
+8. **Backtracking** panel (unused here)
+9. Selected element inspector
+10. Selected element description and additional information
 
 ## Menu bar
 Menu bar contains the following menus: File, Edit and Special.
