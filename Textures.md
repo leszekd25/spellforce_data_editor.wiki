@@ -59,6 +59,7 @@ The weight of the particular tile in the group. It can take any integer value gr
 When you're done setting up groups, click on **Apply** button to paint the terrain. The process goes as follows:
 - If the angle between terrain and the horizontal plane is lower than slope threshold, **Tiles below threshold** group is used to paint the terrain. Otherwise, **Tiles above threshold** group is used.
 - When a group is determined, a tile type is chosen randomly from the group, depending on weights. In the example above, tile ID 19 has weight 1, and tile ID 2 has weight 3. This means that the terrain will be painted using tile ID 19 with probability 1/4 = 25%, and tile ID 2 - with probability 3/4 = 75%.
+
 ![enter image description here](https://lh3.googleusercontent.com/MDv8VBGZTX2BUcY51fmy-ygYfJHgrtCuDH_vYyYk_tnXyJJ_4seSf3pmMutuHON_jA1bD_jTxNCX)
 
 ## Additional information
