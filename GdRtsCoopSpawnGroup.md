@@ -41,6 +41,7 @@ Wave B starts 8 minutes into the game,  has period of 1 minute and generates one
 Here's timeline of events for your spawn:
 
 - Minute 5: spawn unit X and Y (wave A)
+- Minute 6: nothing
 - Minute 7: spawn unit X and Y (wave A)
 - Minute 8: spawn unit Z (wave B)
 - Minute 9: spawn unit X, Y and Z (wave A and B)
