@@ -3,6 +3,7 @@ Using Map Editor, you can create your own maps from scratch. Click **File->Creat
 
 ## User interface
 You can specify parameters which alter the base look of the map.
+
 ![enter image description here](https://lh3.googleusercontent.com/Gl252KLxitrhw3DeCmu_Jj6QbAHcjAFn7kErjCAjuY5lK_ndVcQgbcJ1a5JjSRW4A8E2AY_h0jsV)
 ### Size
 There are 3 sizes available: **256**, **512**, **1024**. Each describes dimensions of the map - NxN, N being size. It doesn't really matter though - SpellForce automatically clips map size to its minimum upon loading. Just make sure the size is big enough to fit all you want to place on the map. Usually there's no need to use size bigger than 512.
