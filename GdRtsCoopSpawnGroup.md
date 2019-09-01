@@ -2,7 +2,9 @@
 When you place a coop spawn on your map using Map Editor, you can specify the type of the spawn. Each spawn type must be defined in GdRtsCoopSpawnGroup.lua file found in **script** directory of your SpellForce game. This editor allows you to modify the file in an intuitive way.
 
 ## User interface
+
 ![enter image description here](https://lh3.googleusercontent.com/3BJq6yY-riD2P1ERI4P1OBaKtBOmyqz12Lwvp-fZfLirvfCbtDiecVggL9LxDNkwOEqLzFnUFRbI)
+
 The editor is divided in 4 parts.
 1. Spawn type list
 2. Spawn type parameters
