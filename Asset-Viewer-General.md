@@ -23,6 +23,7 @@ Note: Sometimes Asset Viewer can't find any animation suitable for the selected 
 ### Synchronize with GameData Editor
 This is a special viewer mode. Selecting it clears everything from Asset Viewer. Instead, it will display models and animations, depending on what is currently selected in GameData Editor.
 ![enter image description here](https://lh3.googleusercontent.com/mfDh68_Bv5BU04UNCaSLN96WTDKCVOHV-R7xQXm39FIpDWMJ5b89KREQeILjd5Wfel4z6C4nFNVS)
+
 When you select any element in GameData Editor while Asset Viever is in synchronization mode, the viewer will display the selected element (whenever possible). If the selected element is an animated object (a military unit, for example), animation player is activated, and the secondary list fills up with any suitable animations found for the object.
 ### Music
 Selecting Music viewer mode activates sound player. 
