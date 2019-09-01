@@ -17,7 +17,7 @@ Here's a short description of the Map Editor interface.
 Menu bar contains the following menus: File, Tools.
 ### File
 #### Create new map
-Choosing the option will bring **Map Creator** tool into view. More on creating maps on page **Creating maps**.
+Choosing the option will bring **Map Creator** tool into view. More on creating maps on page **[Creating maps](https://github.com/leszekd25/spellforce_data_editor/wiki/Creating-maps)**.
 #### Load map
 Loads selected map into the editor. If you have a map already open, you will be prompted to save the current map.
 Loaded maps are stored in-memory, so there's no risk of _accidentally_ overwriting existing maps.
@@ -37,25 +37,25 @@ This tool allows you to automatically texture the map, depending on the local sl
 
 ## Editor mode selection
 Map Editor allows you to edit nearly every aspect of the map, and it would quickly get bothersome to have to constantly keep everything in mind while editing. There are currently 11 editor modes, each helping you perform a specific task. The modes are listed below, and each mode has a dedicated page.
-### Heightmap
+### [Heightmap](https://github.com/leszekd25/spellforce_data_editor/wiki/Heightmap)
 Every map is build upon a terrain generated from a heightmap. This mode enables you to edit the terrain height with a variety of tools.
-### Textures
+### [Textures](https://github.com/leszekd25/spellforce_data_editor/wiki/Textures)
 In addition to height data, each map is provided with texture data. In this mode, you can paint terrain with a variety of textures.
-### Terrain flags
+### [Terrain flags](https://github.com/leszekd25/spellforce_data_editor/wiki/Terrain-flags)
 In this mode, you may optionally designate some parts of the terrain to become impassable and/or to obstruct vision of in-game units.
-### Lakes
+### [Lakes](https://github.com/leszekd25/spellforce_data_editor/wiki/Lakes)
 All maps are surrounded by an all-encompassing ocean, but you can place additional water bodies on the map, called lakes. This mode serves as a lake tool.
 
 The next 3 modes are similar to each other, so they will share the same page.
-### Units, objects, buildings
+### [Units, objects, buildings](https://github.com/leszekd25/spellforce_data_editor/wiki/Units,-Buildings,-Objects)
 Without units, objects and buildings, maps would become barren, and the game probably boring, as you couldn't be able to do anything of interest. These three modes allow you to edit these entities on the map-level.
-### Decorations
+### [Decorations](https://github.com/leszekd25/spellforce_data_editor/wiki/Decorations)
 While textures paint the map terrain, decorations - mushrooms, patches of grass, plants - give it a lively look. You can place and edit them in this mode.
-### NPCs
+### [NPCs](https://github.com/leszekd25/spellforce_data_editor/wiki/NPCs)
 Campaign maps are full of NPCs - if you want a unit or an object to exhibit unusual or special behavior, you must assign it a NPC ID. This mode serves as a manager of all NPCs on the map.
-### Miscellaneous objects
+### [Miscellaneous objects](https://github.com/leszekd25/spellforce_data_editor/wiki/Miscellaneous-objects)
 This mode allows you to edit monster camps, bindstones, hero and army monuments, and portals.
-### Metadata
+### [Metadata](https://github.com/leszekd25/spellforce_data_editor/wiki/Metadata)
 In here you will find everything that functions over the usual gameplay - global spawn parameters, player starting locations, and multiplayer team compositions.
 
 ## Inspector
