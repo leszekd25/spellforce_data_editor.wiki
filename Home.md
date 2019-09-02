@@ -18,8 +18,11 @@ A complementary tool for GameData Editor, **[SQL Modifier](https://github.com/le
 
 ## Requirements
 .Net Framework 4 or higher
+
 OpenGL 3.3 or higher
+
 2 GB of RAM
+
 It is recommended that you have **[Dragon UnPacker](https://www.elberethzone.net/dragon-unpacker.html)** extraction tool - while SpellForce Editor is able to extract files from the game PAKs, it doesn't have an option to do this explicitly.
 Some of the tools require you to **specify game directory** - simply provide it with the path to the game folder, and the application will do the rest.
 
