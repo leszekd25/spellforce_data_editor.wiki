@@ -36,33 +36,40 @@ This tool allows you to automatically texture the map, depending on the local sl
 
 ## Editor mode selection
 Map Editor allows you to edit nearly every aspect of the map, and it would quickly get bothersome to have to constantly keep everything in mind while editing. There are currently 11 editor modes, each helping you perform a specific task. The modes are listed below, and each mode has a dedicated page.
-### [Heightmap](https://github.com/leszekd25/spellforce_data_editor/wiki/Heightmap)
+### [Heightmap](https://github.com/leszekd25/spellforce_data_editor/wiki/Heightmap) (Alt+H)
 Every map is build upon a terrain generated from a heightmap. This mode enables you to edit the terrain height with a variety of tools.
-### [Textures](https://github.com/leszekd25/spellforce_data_editor/wiki/Textures)
+### [Textures](https://github.com/leszekd25/spellforce_data_editor/wiki/Textures) (Alt+T)
 In addition to height data, each map is provided with texture data. In this mode, you can paint terrain with a variety of textures.
-### [Terrain flags](https://github.com/leszekd25/spellforce_data_editor/wiki/Terrain-flags)
+### [Terrain flags](https://github.com/leszekd25/spellforce_data_editor/wiki/Terrain-flags) (Alt+F)
 In this mode, you may optionally designate some parts of the terrain to become impassable and/or to obstruct vision of in-game units.
-### [Lakes](https://github.com/leszekd25/spellforce_data_editor/wiki/Lakes)
+### [Lakes](https://github.com/leszekd25/spellforce_data_editor/wiki/Lakes) (Alt+L)
 All maps are surrounded by an all-encompassing ocean, but you can place additional water bodies on the map, called lakes. This mode serves as a lake tool.
 
 The next 3 modes are similar to each other, so they will share the same page.
-### [Units, objects, buildings](https://github.com/leszekd25/spellforce_data_editor/wiki/Units,-Buildings,-Objects)
+### [Units, objects, buildings](https://github.com/leszekd25/spellforce_data_editor/wiki/Units,-Buildings,-Objects) (Alt+U, Alt+B, Alt+O)
 Without units, objects and buildings, maps would become barren, and the game probably boring, as you couldn't be able to do anything of interest. These three modes allow you to edit these entities on the map-level.
-### [Decorations](https://github.com/leszekd25/spellforce_data_editor/wiki/Decorations)
+### [Decorations](https://github.com/leszekd25/spellforce_data_editor/wiki/Decorations) (Alt+D)
 While textures paint the map terrain, decorations - mushrooms, patches of grass, plants - give it a lively look. You can place and edit them in this mode.
-### [NPCs](https://github.com/leszekd25/spellforce_data_editor/wiki/NPCs)
+### [NPCs](https://github.com/leszekd25/spellforce_data_editor/wiki/NPCs) (Alt+N)
 Campaign maps are full of NPCs - if you want a unit or an object to exhibit unusual or special behavior, you must assign it a NPC ID. This mode serves as a manager of all NPCs on the map.
-### [Miscellaneous objects](https://github.com/leszekd25/spellforce_data_editor/wiki/Miscellaneous-objects)
+### [Miscellaneous objects](https://github.com/leszekd25/spellforce_data_editor/wiki/Miscellaneous-objects) (Alt+M)
 This mode allows you to edit monster camps, bindstones, hero and army monuments, and portals.
-### [Metadata](https://github.com/leszekd25/spellforce_data_editor/wiki/Metadata)
+### [Metadata](https://github.com/leszekd25/spellforce_data_editor/wiki/Metadata) (Alt+E)
 In here you will find everything that functions over the usual gameplay - global spawn parameters, player starting locations, and multiplayer team compositions.
 
 ## Inspector
 Each mode uses a different inspector, which usually contains parameters you can edit to alter appearance of selected entities, or behavior of **3D cursor**. Each editor mode page describes its own inspector.
 
 ## 3D display
-Taking over half of the editor interface, 3D display shows you what your map looks like at the given moment. You can move around the map by holding Middle Mouse Button and moving mouse around. You can also zoom in and out by using Mouse Scroll.
-While Mouse Cursor hovers over the 3D display, 3D cursor (a **bright yellow** beam) is shown on the map, which indicates where an operation will take place.
+Taking over half of the editor interface, 3D display shows you what your map looks like at the given moment.
+
+Display controls:
+- Left, Right, Up, Down - control position of 3D camera
+- Home, End, PageUp, PageDown - control angle of 3D camera
+- Hold and drag Middle Mouse Button over the 3D display - control angle of 3D camera
+- Mouse Scroll - zoom in/out
+
+Move the sliders above the display to control the strength of movement and rotation, respectively. Click Reset Camera button to reset camera angle and zoom level to default values.
 
 ## Editor Status
 Usually it shows you 3D cursor position on the map. Depending on editor mode, it will show additional information.
