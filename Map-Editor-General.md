@@ -33,7 +33,7 @@ Closes the editor. You will be prompted to save the map before closing.
 There are currently 2 tool available.
 #### Slope-based paint
 This tool allows you to automatically texture the map, depending on the local slope. It's meant to speed up the process of painting the map, as they might grow large in size and painting every bit of terrain manually might be tedious work. More on this tool in **Textures** page.
-### Visibility settings
+#### Visibility settings
 Here you have access to visibility toggles for the following visual elements: units, buildings, objects, decorations, overlays and lakes (more on those later). Additionally, you can force editor to visualize heights on the map, and to display grid with user-defined color.
 
 ## Main panel
@@ -42,7 +42,7 @@ Main panel contains many switches and options which alter the editor behavior. T
 Terrain mode governs heightmap geometry, lake placement and additional flags which determine where you can move your units to in game.
 ### [Textures](https://github.com/leszekd25/spellforce_data_editor/wiki/Textures) (Ctrl+2)
 In addition to height data, each map is provided with texture data. In this mode, you can paint terrain with a variety of textures. You can also specify base set of textures available on the map, and create custom tiles.
-### [Entities](https://github.com/leszekd25/spellforce_data_editor/wiki/Entities)(Ctrl+3)
+### [Entities](https://github.com/leszekd25/spellforce_data_editor/wiki/Entities) (Ctrl+3)
 Entities are anything that stands out from base terrain. In particular, those are: units, buildings, objects, monuments, bindstones, portals and monster camps (coop mode). This editor mode allows you to create, modify and delete entities on the map.
 ### [Decorations](https://github.com/leszekd25/spellforce_data_editor/wiki/Decorations) (Ctrl+4)
 While textures paint the map terrain, decorations - mushrooms, patches of grass, plants - give it a lively look. You can place and edit them in this mode.
