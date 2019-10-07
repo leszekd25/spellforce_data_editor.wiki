@@ -1,49 +1,28 @@
-# Textures editor mode
-Using this mode, you can bring color to your freshly built. barren terrain. You can set up which textures will be used, define custom tiles made by mixing textures together, and mode.
+# Textures mode
+Using this mode, you can bring color to your freshly built. barren terrain. You can set up which textures will be used, define custom tiles made by mixing textures together, and more.
 
 ## User interface
-![enter image description here](https://lh3.googleusercontent.com/NHbQ8fW-S4ymdEcd7iN3-BK22cRLQKeeZreFmFMe9fFc6NLXGHEuu_7_sqqddXKYDUf4NAwgoqdd)
-1. Base textures panel
-2. Tile panel
-3. Paint brush
+![enter image description here](https://lh3.googleusercontent.com/NcuFOZdMDx6mfegpsVDmIHfmse-Fy0HyoyRf1xZ5xTuuHtHXOAoKAU7xvtTPnO6wmyhG3iBLdfod)
 
-### Base textures panel
-Maps come with predefined 32 textures used to paint the terrain with and create custom tiles from. Click any of the textures, then edit "Texture ID" field to change the base texture. Texture ID can take values from 0 to 119. If you provide invalid value, the field will turn **red**, and the texture will not be changed.
+### Modify texture set
+Each map comes with 32 predefined base textures chosen from all available terrain textures in the game. Texture ID 0 is always reserved and can't be changed by any means, leaving 31 modifiable textures. Click on this button to modify this texture set, for example turning grassy plains into snowy desert.
 
-If you want to preview all available base textures, right now there's no option to do that in editor. You can use Dragon UnPacker to open file pak\\sf1.pak, and look at all textures named landscape_island_*.dds, as those are used in editor and in game to paint terrain.
+![](https://lh3.googleusercontent.com/ZvF0cVRP_xAFoJ_ibwnpHbKgef_S080Thk2buA2-PMTvRfV9Dwtu1KXYcyJkpUIrzP8B9MF0Hmyp)
 
-You should not change the first of 32 base textures, as it's used by game to denote areas submerged in ocean. Changing it might give unpredictable results.
-
-### Tile panel
-When you paint the terrain, you don't use textures, but **tiles**.
-#### Tile list
-There is a total of 255 tiles defined in map file. Each tile contains texture data, texture weighting and whether the tile blocks movement/vision or not. However, SpellForce gives special meaning to some tiles.
-- Tile 0 is the ocean tile.
-- Tiles from 1 to 31 are base tiles, each made up of exactly one base texture corresponding to the ones in base texture panel.
-- Tiles from 32 to 223 are custom tiles, and are made of up to 3 base textures mixed together.
-- Tiles from 224 to 254 are hidden on the list, but they are internally the ones painted on the map whenever you use tiles 1-32. They are just copies of tiles 1-32, so don't worry about it.
-#### Tile mixing
-Tiles from 32 to 223, as denoted above, are custom tiles, and only those can use tile mixer. You can specify up to 3 base textures, together with weights, to mix the textures and define a new tile. Weights should sum up to 255.
-Note: Currently tile preview only shows mix of two first textures. The textures are still correctly mixed in game.
-#### Tile flags
-Tiles can be set up to block movement and/or vision. You can create natural walls using impassable tiles, which is pretty useful.
-
-### Paint brush
+### Brush settings
 You use brush to paint on terrain - whether it's height paint, texture paint, or anything else.
 #### Size
 Radius of the brush. The larger the size, the bigger the area affected by brush.
 #### Shape
 Currently, brush supports 3 shapes: **Square**, **Circle**, **Diamond**. Circle is the default shape, and is usually enough for most cases.
-#### Interpolation mode
-This is unused.
 #### Match movement flags
 A special property of paint brush, it allows you to paint only on terrain which blocks movement, or only on terrain which doesn't block it, depending on whether the tile you paint with blocks movement or not. Very useful when you have already painted mountains with one tile, but want to change the tile to another type.
 
-## 3D display controls
-Use LMB to paint the terrain with chosen tile. Press RMB to set tile to paint with based on tile at the 3D cursor position.
+### Tile type
+Tile inspector allows you to select tile to paint with. There are 2 tile types: base tile, which encompasses all modifiable base textures provided for the currently open map, and custom tile, which are made by mixing base textures. See Inspector below.
 
 ## Slope-based paint
-A special painting tool exists for modifying the look of the map. Slope-based paint tool can be found under **Tools->Slope-based paint**. It is used to paint whole map depending on how steep the terrain is.
+A special painting tool for modifying the look of the map. It is used to paint whole map depending on how steep the terrain is.
 
 ![enter image description here](https://lh3.googleusercontent.com/l4cqFrwZmxyd2W0yCD9Xb6RlMxNW1Oy1DCT3BvkyOrwC3r4lH4GAxDLGS1YMXeL3UHN1s5lQr0mi)
 
@@ -62,8 +41,16 @@ When you're done setting up groups, click on **Apply** button to paint the terra
 
 ![enter image description here](https://lh3.googleusercontent.com/MDv8VBGZTX2BUcY51fmy-ygYfJHgrtCuDH_vYyYk_tnXyJJ_4seSf3pmMutuHON_jA1bD_jTxNCX)
 
+## Inspector
+Texture inspector lets you choose which tile to paint the map with. If selected tile type is Base, the inspector will display all modifiable base textures (ID 1 to 31). If selected tile type is Custom, the inspector will display all custom tiles provided by the user, and give you an option to add or remove tiles.
+[TODO]
+### Blocks movement/vision
+You can specify whether selected tile type blocks unit movement and vision in the game.
+
+## 3D display controls
+Use LMB to paint the terrain with chosen tile. Press RMB to set tile to paint with based on tile at the 3D cursor position.
+
 ## Additional information
-Editor Status shows terrain tile at the 3D cursor position while you're in Textures editor mode.
 
 You can't paint terrain with height set to 0 - it will be automatically painted with tile 0.
 
