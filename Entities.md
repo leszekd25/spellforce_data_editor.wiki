@@ -1,6 +1,6 @@
 # Entities editor mode
 
-Entity is anything that alters the gameplay in any way and alters the gameplay. This editor mode allows you to place, edit and remove entities on the map.
+Entity is anything that alters the gameplay in any way and can be placed on the map. This editor mode allows you to place, edit and remove any and all entities on the map.
 
 This editor mode has 7 submodes: Units, Buildings, Objects, Coop camps, Bindstones, Portals and Monuments. The user interface of all these modes is similar to each other, so it will be presented in one go.
 
