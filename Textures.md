@@ -42,8 +42,17 @@ When you're done setting up groups, click on **Apply** button to paint the terra
 ![enter image description here](https://lh3.googleusercontent.com/MDv8VBGZTX2BUcY51fmy-ygYfJHgrtCuDH_vYyYk_tnXyJJ_4seSf3pmMutuHON_jA1bD_jTxNCX)
 
 ## Inspector
-Texture inspector lets you choose which tile to paint the map with. If selected tile type is Base, the inspector will display all modifiable base textures (ID 1 to 31). If selected tile type is Custom, the inspector will display all custom tiles provided by the user, and give you an option to add or remove tiles.
-[TODO]
+Texture inspector lets you choose which tile to paint the map with. If selected tile type is Base, the inspector will display all modifiable base textures (ID 1 to 31) (as seen on top of this page).
+
+If selected tile type is Custom, the inspector will change its appearance.
+
+![](https://lh3.googleusercontent.com/2j7n6AZHSLmspfOzTfvm8AShIXscn0N39vy9JmchN_FODILe-QO6kL9InIGwNmvhNohkgQ4OJtzk)
+
+Use Add button to create new tile types, and Delete to remove them from the available tile types selection. Note that deleting a tile type does not remove tiles of this type on the map.
+
+### Mixing panel
+Custom tiles are a mix of up to 3 base textures. Change textures and weights to alter tile type appearance. The weights should sum up to 255 for desired results.
+
 ### Blocks movement/vision
 You can specify whether selected tile type blocks unit movement and vision in the game.
 
