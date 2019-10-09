@@ -24,7 +24,7 @@ These entity types have similar parameters. For clarity, if there is a parameter
 #### Entity ID
 You can change selected entity's ID by editing this parameter. The change will be reflected on the map display.
 #### NPC ID
-Each unit, building and object can have an NPC ID assigned to it. If the NPC ID is not 0, a script script/pXXX/nYYYY.lua will be loaded (if present), where XXX is platform ID (specified in gamedata in category **38. Map data**, 6666 otherwise), and YYYY is NPC ID.
+Each unit, building and object can have an NPC ID assigned to it. If the NPC ID is not 0, a script **script/pXXX/nYYYY.lua** will be loaded (if present), where XXX is platform ID (specified in gamedata in category **38. Map data**, 6666 otherwise), and YYYY is NPC ID.
 #### Group (U)
 Currently unknown...
 #### Level (B)
