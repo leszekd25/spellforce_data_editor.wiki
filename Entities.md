@@ -10,7 +10,7 @@ This editor mode has 7 submodes: Units, Buildings, Objects, Coop camps, Bindston
 ### Entity ID
 Specify entity ID to place it on the map.
 - Units mode: You can also specify a unit to place by selecting unit race, and then a unit that belongs to that race from two additional menus.
-- Coop camps: You can't specify entity ID in this mode. Instead, you get an option to edit coop camp types. IT is the same as **GdRtsCoopCampSpawns.lua** option in the SQL Modifier.
+- Coop camps: You can't specify entity ID in this mode. Instead, you get an option to edit coop camp types. It is the same as **GdRtsCoopCampSpawns.lua** option in the SQL Modifier.
 - Bindstones, Portals: You can't specify entity ID in these modes. Each object of one of these types is handled uniquely by the game.
 - Monuments mode: Instead of specifying entity ID, you can specify monument type from 7 available types: Human, Elf, Dwarf, Orc, Troll, Dark elf and Hero.
 
