@@ -16,8 +16,12 @@ Specify entity ID to place it on the map.
 
 ### Entity inspector
 Each entity on the map has a set of parameters which modify its appearance, behavior or other aspects.
+
 All entities have read-only Position parameter which displays the entity's starting position on the map.
+
 All entities except Coop camps have Angle parameter, which modifies the entity's starting angle.
+
+Every entity inspector also has a list of all entities of given type on the map. Select an entity on the list to center the display on it and to edit its parameters.
 
 ### Unit, Building, Object inspector
 These entity types have similar parameters. For clarity, if there is a parameter which only applies to one of the entity types, it will be annotated by (U) for units, (B) for buildings and/or (O) for objects.
