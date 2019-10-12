@@ -24,7 +24,8 @@ OpenGL 3.3 or higher
 2 GB of RAM
 
 It is recommended that you have **[Dragon UnPacker](https://www.elberethzone.net/dragon-unpacker.html)** extraction tool - while SpellForce Editor is able to extract files from the game PAKs, it doesn't have an option to do this explicitly.
-Some of the tools require you to **specify game directory** - simply provide it with the path to the game folder, and the application will do the rest.
+
+Some of the tools require you to specify game directory. To do this, click the **Specify game directory** button, and select the installation directory of your SpellForce game. If you have the Steam version of the game, it's probably  Steam/steamapps/common/Spellforce.
 
 ## Additional information
 When you run the SpellForce Editor, the application checks whether there's a new version available - it will signalize you if that's the case.
