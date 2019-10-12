@@ -25,6 +25,24 @@ After erosion is generated, the generated erosion grid is layered over the heigh
 #### Erosion blur strength
 The higher this value, the more the grid is blurred. Usually 1.0 is a good value, though nothing stops you from experimenting.
 
+## Map requirements
+There are conditions that must be met in order to be able to play the map with SpellForce.
+### Campaign requirements
+There are none. Though you need portals and bindstones to access the map in the first place.
+### Coop requirements
+1) 3 bindstones, and some terrain around bindstones that units can walk through
+2) **Portal to Return** placed somewhere on the map
+3) One team composition, containing one team. This team must have 3 players, corresponding to the bindstones.
+### Multiplayer requirements
+1) X amount of bindstones
+2) Team compositions. Each team composition should have 2, 3 or 4 teams. The total player count for all teams in a single composition must be equal to X. Each team in any team composition must have at least one player.
+
+For example, you make a 6-player map, with 2-team variant, 3-team variant and 4-team variant. You must specify a team composition for each variant. In this example, valid team compositions could look like this:
+- 2-team: Team A has players 1, 2 and 3, while Team B has players 4, 5 and 6
+- 3-team: Team A has players 1 and 4, Team B has players 2 and 5, Team C has players 3 and 6
+- 4-team: Team A has players 1 and 2, Team B has players 3 and 4, Team C has only player 5, Team D has only player 6.
+These team composition meet all conditions mentioned above.
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTIwMjM1OTI2NjddfQ==
