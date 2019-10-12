@@ -41,6 +41,7 @@ For example, you make a 6-player map, with 2-team variant, 3-team variant and 4-
 - 2-team: Team A has players 1, 2 and 3, while Team B has players 4, 5 and 6
 - 3-team: Team A has players 1 and 4, Team B has players 2 and 5, Team C has players 3 and 6
 - 4-team: Team A has players 1 and 2, Team B has players 3 and 4, Team C has only player 5, Team D has only player 6.
+
 These team composition meet all conditions mentioned above.
 
 > Written with [StackEdit](https://stackedit.io/).
