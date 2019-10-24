@@ -30,7 +30,9 @@ Closes currently open map. You will be prompted to save the map before closing.
 Closes the editor. You will be prompted to save the map before closing.
 
 ### Tools
-There are currently 2 tool available.
+Here you can find additional tools/options for the map editor.
+#### Import/Export heightmap
+You can import BMP or PNG heightmap files to replace the currently opened map's heightmap, and export currently opened map's heightmap as PNG file. More on **Terrain** page [todo].
 #### Slope-based paint
 This tool allows you to automatically texture the map, depending on the local slope. It's meant to speed up the process of painting the map, as they might grow large in size and painting every bit of terrain manually might be tedious work. More on this tool in **Textures** page.
 #### Visibility settings
