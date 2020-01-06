@@ -55,10 +55,10 @@ When you select a mesh or an animated mesh, or use synchronized viewer mode, thi
 
 While you hold Left Mouse Button over the display, you can move around the camera. Controls:
 
- - W: move camera forward
- - A: strafe left
- - S: move camera backward
- - D: strafe right
+ - Up arrow: move camera forward
+ - Left arrow: strafe left
+ - Down arrow: move camera backward
+ - Right arrow: strafe right
  - Move mouse around: change camera angle
 
 > Written with [StackEdit](https://stackedit.io/).
