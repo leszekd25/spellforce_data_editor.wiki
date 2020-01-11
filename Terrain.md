@@ -85,7 +85,7 @@ Use RMB anywhere else to deselect any selected lake.
 While terrain tiles (see Textures mode) can have optionally set movement and visibility flags, you can set custom flags in this editor mode. This is sometimes a necessity - many objects in game don't have built-in collision mesh and units would simply pass through these objects, were it not for the custom flags.
 
 ## User interface
-![enter image description here](https://lh3.googleusercontent.com/w6V3K5Adrid71C4FbYiTMCbv4Wf5J9dQETGQMTxY52cctd9tMEXT1a3UNLSgS6awQgnM7z_MObVC)
+![enter image description here](https://lh3.googleusercontent.com/CBPQbXE6ZP2WlWnMQpKluZgDl6szdrjf91RzokssLcZ9ODbM6LJNX-ojlJcUV9lSRLXVDHtXBYiq)
 
 ### Brush settings
 You use brush to paint on terrain - whether it's height paint, texture paint, or anything else.
@@ -97,8 +97,8 @@ Currently, brush supports 3 shapes: **Square**, **Circle**, **Diamond**. Circle 
 ### Flag type
 There are two modes: **Movement** and **Visibility**. You can set custom flags depending on which flag mode you are in.
 
-### Display flags
-You can turn on and off flag display for both movement and visibility flags. Tile movement flags are **maroon**. Custom movement flags are **bright red**. Custom visibility flags are **bright yellow**.
+### Flag colors
+Tile movement flags are **maroon**. Custom movement flags are **bright red**. Custom visibility flags are **bright yellow**. If a tile is affected by both visibility and movement flag, it turns **orange**.
 As for now, there are no tile visibility flags - it appeared that not a single official map uses those.
 
 ## Inspector
