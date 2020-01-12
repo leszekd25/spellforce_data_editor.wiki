@@ -35,6 +35,8 @@ After you specify game directory, **pakdata.dat** will be generated. Don't remov
 **config.txt** contains various settings for many different things in the editor. Check it out, maybe you'll find something interesting there!
 
 After you close the SpellForce Editor, **UserLog.txt** is generated, which contains details on nearly every operation the editor performs. When the editor closes unexpectedly due to an error, it will also contain details of the error.
+
+Map Editor is known to not work on version 1.52 of the game (Gold Edition). Version 1.54.75000 (Platinum Edition, available through Good Old Games and Steam) is required for it to work. This is to be resolved eventually...
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbNTQ2NzEwNDA2XX0=
