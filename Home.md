@@ -23,7 +23,7 @@ A complementary tool for GameData Editor, **[SQL Modifier](https://github.com/le
 
 OpenGL 3.3 or higher
 
-2 GB of RAM
+1-2 GB of RAM, depending on the map
 
 It is recommended that you have **[Dragon UnPacker](https://www.elberethzone.net/dragon-unpacker.html)** extraction tool - while SpellForce Editor is able to extract files from the game PAKs, it doesn't have an option to do this explicitly.
 
