@@ -3,6 +3,7 @@ Welcome to **SpellForce Editor**, a set of tools made with the intention of enab
 
 ## GameData Editor
 **[GameData Editor](https://github.com/leszekd25/spellforce_data_editor/wiki/GameData-Editor-General)** allows you to modify the main database of the game - **GameData.cff**. This file contains, among others, information about all text entries in the game, all unit stats, their equipment and spells, spell data itself, available races, and more. All data in the database can be modified.
+
 This editor was initially created by Insigar from SpellForce forums, then improved by yours truly.
 
 ## Asset Viewer
