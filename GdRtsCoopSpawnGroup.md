@@ -13,7 +13,7 @@ The editor is divided in 4 parts.
 
 ## Spawn type list
 All types defined in the script are listed here. You are not allowed to remove any defined spawn type from within this editor - you can only add new types using **Add new spawn type** button, or edit existing spawn types. Select a type from the list to edit its parameters. 
-Spawn types are automatically numbered sequentially from 1 onwards. While it is possible to add types numbered above 255, it is not advised so, because the game can only read types from 1 to 255.
+Spawn types are automatically numbered sequentially from 1 onwards. You can provide up to 65536 different spawn types.
 
 ## Spawn type parameters
 ### Name
