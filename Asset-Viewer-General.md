@@ -46,9 +46,9 @@ When you select a mesh or an animated mesh, or use synchronized viewer mode, thi
 
 While you hold Left Mouse Button over the display, you can move around the camera. Controls:
 
-Left, Right, Up, Down - control position of 3D camera
-Move mouse around - control angle of 3D camera
-Mouse Scroll - zoom in/out
+- Left, Right, Up, Down - control position of 3D camera
+- Move mouse around - control angle of 3D camera
+- Mouse Scroll - zoom in/out
 
 ## Options
 These options are currently available in Asset Viewer.
