@@ -4,13 +4,7 @@ Game directory has to be specified before using this tool, since it uses game PA
 
 ## User Interface
 Here's a short description of Asset Viewer interface.
-![enter image description here](https://lh3.googleusercontent.com/cwjjmJeh5WerFVV44-kKsYqVFWqT8OOFHGmR9VULphz6zyciVAWm6fawg1Ztc4pOHe-zr2ylduYP)
-1. Viewer mode
-2. Primary item panel
-3. Animation/sound player
-4. Secondary item panel
-5. Viewer Status
-6. **3D display**
+![enter image description here](https://lh3.googleusercontent.com/NqFfxpOqy9BruDN3QDv4lBSFcacrjBrwhb6olTUzAsh8AbjrlimyqoeZTcTeHijIvzSJCimczxbn)
 
 ## Viewer mode
 There are 6 available modes, listed below.
@@ -22,7 +16,6 @@ Selecting Animation viewer mode activates animation player. Primary item list fi
 Note: Sometimes Asset Viewer can't find any animation suitable for the selected animated mesh, or it finds animations which do not fit the mesh. This is a limit of the application: it uses file names to find animations for the mesh, and some file names don't follow the expected pattern.
 ### Synchronize with GameData Editor
 This is a special viewer mode. Selecting it clears everything from Asset Viewer. Instead, it will display models and animations, depending on what is currently selected in GameData Editor.
-![enter image description here](https://lh3.googleusercontent.com/mfDh68_Bv5BU04UNCaSLN96WTDKCVOHV-R7xQXm39FIpDWMJ5b89KREQeILjd5Wfel4z6C4nFNVS)
 
 When you select any element in GameData Editor while Asset Viever is in synchronization mode, the viewer will display the selected element (whenever possible). If the selected element is an animated object (a military unit, for example), animation player is activated, and the secondary list fills up with any suitable animations found for the object.
 ### Music
@@ -43,9 +36,7 @@ In addition to selecting this mode, you must also specify message type to load i
 After you select message type, primary list fills up with all sounds belonging to the type found in game PAKs.
 
 ## Primary and secondary item panels
-In addition to displaying list of items depending on viewer mode, the panels contain the "**Extract** button. Using it will extract all assets displayed/played currently in the viewer to the SpellForce Editor directory, respecting SpellForce directory tree. 
-
-For example, if you extract a building from game PAKs, two folders will be created in GameData Editor directory: **mesh** and **texture**. 3D building model will land in **mesh** folder, while its textures will end up in **texture** folder.
+In addition to displaying list of items depending on viewer mode, the panels contain the "**Extract** button. Using it will extract all assets displayed/played currently in the viewer to the specified directory. See below for more info.
 
 ## Animation/sound player
 After you open an animation or sound in Asset Viewer, you can use this player to control the played resource. It's pretty straightforward: **Play** plays/resumes the animation/sound, **Stop** stops the animation/sound. Dragging the scroll bar will set the animation/sound time to a given value.
@@ -60,6 +51,21 @@ While you hold Left Mouse Button over the display, you can move around the camer
  - Down arrow: move camera backward
  - Right arrow: strafe right
  - Move mouse around: change camera angle
+
+## Options
+These options are currently available in Asset Viewer.
+### Reset camera (Space)
+Resets camera position and rotation to its original position. Useful when you get lost.
+### Reload scene (Ctrl+R)
+Hot reloads currently viewed scene. When you add new assets to the game files while you're viewing the current ones in Asset Viewer, this option will allow you to see the new assets immediately in the viewer.
+### Extraction settings
+![enter image description here](https://lh3.googleusercontent.com/92KaQkVKk4R-6JsRLivN3R1cBFLNq1wrzGfTltUSqpHsaOhmhGGmiFkF0ZFhElqWyUcKjIT_VLu4)
+#### Extraction directory
+Files extracted using the **Extract** button will be placed in this directory. When left empty, it will be the SpellForce Editor directory.
+#### Extraction mode
+There are two extraction modes available:
+* All in one directory: all files will be placed directly in the extraction directory
+* Subdirectories: files will be placed in their respective directories, which follow the SpellForce directory layout. These directories will be created in the extraction directory.
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
