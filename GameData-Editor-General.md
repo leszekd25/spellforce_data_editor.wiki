@@ -5,7 +5,7 @@ Game directory doesn't have to be specified in order to use this tool.
 ## User Interface
 Here's a short description of the GameData Editor interface.
 
-![enter image description here](https://lh3.googleusercontent.com/a0HAwkbCDcYcxT-K-VRf-JmHL_MLFnxUd0XoI5v0hA4Df9M520M4_X_zk1mtMRtDJf4_CSIVSRs4)
+![enter image description here](https://lh3.googleusercontent.com/24m6-m3C5yUINGrI-5X19U70VaDRV-OkhahmBpHLPf5qo_JK4W3Bv6zwqdLF6nwIKqxGVY5JSv8w)
 
 1. Opened GameData file
 2. Menu bar
@@ -94,6 +94,8 @@ On the left side of the backtrack panel you see the name of the element the game
 ## Selected element inspector
 The main part of the GameData Editor is this inspector. It allows you to view and edit data contained in the selected element. The data types range from numerical, to text, to bitfields.
 Some text fields are limited in length, so keep that in mind.
+
+Certain categories contain "bridges" - buttons which allow you to create elements of different categories, that are related to currently selected element, and go to those elements directly. These help adding complex elements, such as items or units. Bridges are highlighted with **yellow** color if you can create a new element, or usual **orange** if the element already exists.
 
 ## Selected element description and additional information
 Some of the information contained in the game data isn't provided explicitly - for example, how much XP you can gain from killing same unit over and over (yes, there is a limit). This panel infers such information from available data and is generally a useful thing to have.
