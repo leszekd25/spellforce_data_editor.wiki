@@ -108,6 +108,10 @@ This mode does not have an inspector.
 ## 3D display controls
 Use LMB to set custom flags on terrain according to flag mode. Use RMB to remove custom flags from terrain according to flag mode.
 
+# Weather
+
+TODO : )
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTE3MDI2MjQzMDldfQ==
