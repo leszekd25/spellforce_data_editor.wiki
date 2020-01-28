@@ -55,10 +55,10 @@ Sets the portal ID, as present in category **39. Portal locations** in gamedata.
 Monuments are the main element of the RTS part of SpellForce. They let you recruit units and create fortifications, among other things.
 There are no additional parameters for monuments. To change monument type, remove a monument and place the monument of the type you want, as provided on the main panel.
 
-## 3D display controls.
+## 3D display controls
 Click with LMB to select an entity under the 3D cursor. If no entity is under the cursor, a new entity will be created at the 3D cursor position, accordingly with main panel settings.
-Click with LMB over a selected entity and drag the mouse to move the entity around the map.
-Click with RMB over any entity to remove it from the map.
+Holding Shift and clicking LMB will move selected entity to the 3D cursor.
+Click with RMB over any entity to remove it from the map. Clicking RMB on an empty space will deselect currently selected entity.
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
