@@ -57,7 +57,9 @@ There are no additional parameters for monuments. To change monument type, remov
 
 ## 3D display controls
 Click with LMB to select an entity under the 3D cursor. If no entity is under the cursor, a new entity will be created at the 3D cursor position, accordingly with main panel settings.
+
 Holding Shift and clicking LMB will move selected entity to the 3D cursor.
+
 Click with RMB over any entity to remove it from the map. Clicking RMB on an empty space will deselect currently selected entity.
 
 > Written with [StackEdit](https://stackedit.io/).
