@@ -34,6 +34,10 @@ These entity types have similar parameters. For clarity, if there is a parameter
 You can change selected entity's ID by editing this parameter. The change will be reflected on the map display.
 #### NPC ID
 Each unit, building and object can have an NPC ID assigned to it. If the NPC ID is not 0, a script **script/pXXX/nYYYY.lua** will be loaded (if present), where XXX is platform ID (specified in gamedata in category **38. Map data**, 6666 otherwise), and YYYY is NPC ID.
+
+You can attempt to open the selected NPC script by pressing the **Open script** button next to the NPC ID. If the script doesn't exist, it will be created instead.
+
+**Warning**: You must have a default program assigned for Lua files (for example, Notepad++) in order for the **Open script** functionality to work correctly. 
 #### Group (U)
 Currently unknown...
 #### Level (B)
